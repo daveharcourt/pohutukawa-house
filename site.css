@@ -264,3 +264,9 @@ dialog button{position:fixed;top:14px;right:14px;width:46px;height:46px;border-r
 .cdots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:color-mix(in srgb,var(--ink) 25%,transparent);cursor:pointer}
 .cdots button.on{background:var(--red)}
 .pagehead:has(.carousel),.pagehead:has(.duo){padding-bottom:clamp(18px,2.2vw,30px)}
+/* bigger timeline photos (v50) */
+#timeline .years{max-width:1100px}
+#timeline .years li:has(.tthumb){grid-template-columns:6.5em minmax(0,1fr) 340px;align-items:center}
+#timeline .tthumb{width:340px;height:255px}
+@media(max-width:900px){#timeline .years li:has(.tthumb){grid-template-columns:5.5em minmax(0,1fr) 240px}#timeline .tthumb{width:240px;height:180px}}
+@media(max-width:600px){#timeline .years li:has(.tthumb){grid-template-columns:4.6em minmax(0,1fr);row-gap:10px}#timeline .tthumb{grid-column:2;width:100%;height:auto;aspect-ratio:4/3}}
